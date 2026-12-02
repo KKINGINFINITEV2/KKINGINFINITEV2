@@ -172,11 +172,11 @@ Native Minecraft Bedrock X-Ray scanner built around LeviLamina.
 ## 📊 Stats
 
 <div align="center">
-  <img height="350" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KKINGINFINITEV2&theme=tokyonight&layout=compact&langs_count=20" />
+  <img height="180" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=KKINGINFINITEV2&theme=tokyonight&layout=compact&langs_count=20" />
 </div>
 
 <div align="center">
-  <img height="200" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=KKINGINFINITEV2&theme=tokyonight&show_icons=true" />
+  <img height="180" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=KKINGINFINITEV2&theme=tokyonight&show_icons=true" />
 </div>
 
 <div align="center">
