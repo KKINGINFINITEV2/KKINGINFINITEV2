@@ -1,3 +1,4 @@
+<img width="640" height="358" alt="Banner" src="https://github.com/user-attachments/assets/8a503d40-5b4e-417d-9df0-1e209f33efb7" />
 <h1 align="center">Hi there, I'm KKINGINFINITE 👋</h1>
 
 <p align="center">
