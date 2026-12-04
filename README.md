@@ -46,7 +46,7 @@
 
 ---
 
-## 🌟 My Favorite Weapons
+## 🌟 My languages I work on
 
 **Languages**
 
